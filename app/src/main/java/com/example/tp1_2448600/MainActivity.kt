@@ -1,6 +1,5 @@
 package com.example.tp1_2448600
 
-import android.R
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
@@ -68,7 +67,7 @@ class MainActivity : ComponentActivity() {
 fun CarteJeu(modifier: Modifier = Modifier) {
     Column(modifier = Modifier
         .fillMaxSize()
-        .background(colorResource(R.color.darker_gray))
+        .background(colorResource(R.color.teal_200))
     ) {
         CenterAlignedTopAppBar(
             title = {
@@ -333,11 +332,14 @@ fun AffichageResultats(
             Text("Valeurs : ${resultats.joinToString(" , ")}")
             Text("Somme : $somme", fontWeight = FontWeight.Medium)
 
-//            Image(
-//                painter = painterResource(id =R.color.black),
-//                contentDescription = "de",
-//                modifier = Modifier.size(64.dp)
-//            )
+            Image(
+                painter = painterResource(id =R.drawable.r),
+                contentDescription = "de",
+                modifier = Modifier.size(64.dp)
+            )
+            Text(
+                text = "Premier image"
+            )
         }
     }
 }
